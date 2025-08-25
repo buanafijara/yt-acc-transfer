@@ -1,4 +1,4 @@
 venv
 api_key.json
-client_secrets.json
+client_secrets*
 service_account.json
